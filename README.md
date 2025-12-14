@@ -1,4 +1,4 @@
-# AA3-ENIGMA-Eric-Arnau
+# AA1.2-ENIGMA-Eric-Arnau
 
 # Màquina Enigma Simulada (Projecte Python)
 
